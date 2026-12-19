@@ -14,11 +14,11 @@
 
 | STT | Họ và tên | MSSV | Vai trò & Nhiệm vụ chính | Nhánh GitHub |
 | :---: | :--- | :---: | :--- | :--- |
-| 1 | **Nguyễn Ngọc Trà My** | `[Điền MSSV]` | Nhóm trưởng — Kế hoạch Excel, Khảo sát, Chương 1–2, Tổng hợp Word | `docs/report` |
-| 2 | **Nguyễn Hoài Ân** | `[Điền MSSV]` | Lập trình chính & Quản trị GitHub — `src/game_logic.py`, `src/main.py`, `README.md`, `pytest.ini`, duyệt Pull Request | `main` |
-| 3 | **Trần Thị Như Mai** | `[Điền MSSV]` | Thiết kế & Lưu đồ — Lưu đồ Draw.io (`diagrams/`), Giao diện Console, Chương 3 | `feature/diagrams` |
-| 4 | **Huỳnh Đỗ Tiến Đạt** | `[Điền MSSV]` | Lập trình Utils & Kiểm thử — `src/utils.py`, `tests/test_bingo.py`, Chương 4 | `feature/utils-test` |
-| 5 | **Nguyễn Trần Anh Tú** | `[Điền MSSV]` | Slide, Video & Đánh giá — Slide theo mẫu gốc, Kịch bản Video, Chương 5 | `docs/slide-video` |
+| 1 | **Nguyễn Ngọc Trà My** | `[126000284]` | Nhóm trưởng — Kế hoạch Excel, Khảo sát, Chương 1–2, Tổng hợp Word | `docs/report` |
+| 2 | **Nguyễn Hoài Ân** | `[12001787]` | Lập trình chính & Quản trị GitHub — `src/game_logic.py`, `src/main.py`, `README.md`, `pytest.ini`, duyệt Pull Request | `main` |
+| 3 | **Trần Thị Như Mai** | `[126001204]` | Thiết kế & Lưu đồ — Lưu đồ Draw.io (`diagrams/`), Giao diện Console, Chương 3 | `feature/diagrams` |
+| 4 | **Huỳnh Đỗ Tiến Đạt** | `[126000506]` | Lập trình Utils & Kiểm thử — `src/utils.py`, `tests/test_bingo.py`, Chương 4 | `feature/utils-test` |
+| 5 | **Nguyễn Trần Anh Tú** | `[126000896]` | Slide, Video & Đánh giá — Slide theo mẫu gốc, Kịch bản Video, Chương 5 | `docs/slide-video` |
 
 ---
 
