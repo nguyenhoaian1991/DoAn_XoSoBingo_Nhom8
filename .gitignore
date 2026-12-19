@@ -1,0 +1,22 @@
+# File tạm của Python và pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Môi trường ảo và IDE
+.venv/
+venv/
+.vscode/
+.idea/
+
+# File tạm của hệ điều hành và Office
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Thư mục mẫu và thư mục chia gói / nộp bài nội bộ (không đẩy lên GitHub)
+templates/
+github_share/
+NOP_BAI_GOOGLE_DRIVE_NHOM8_DETAI10/
