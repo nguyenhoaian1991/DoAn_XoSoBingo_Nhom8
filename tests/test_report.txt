@@ -1,0 +1,29 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\pc\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Nhap-Mon-Lap-Trinh
+configfile: pytest.ini
+collecting ... collected 20 items
+
+tests/test_bingo.py::test_01_quay_so_ngau_nhien_hop_le PASSED            [  5%]
+tests/test_bingo.py::test_02_quay_so_voi_ket_qua_mau PASSED              [ 10%]
+tests/test_bingo.py::test_03_cn1_thang_bingo_1_so PASSED                 [ 15%]
+tests/test_bingo.py::test_04_cn1_thua_bingo_1_so PASSED                  [ 20%]
+tests/test_bingo.py::test_05_cn1_all_in_thua_ve_0 PASSED                 [ 25%]
+tests/test_bingo.py::test_06_cn2_thang_2_so_trung PASSED                 [ 30%]
+tests/test_bingo.py::test_07_cn2_thang_bien_3_so_giong_nhau PASSED       [ 35%]
+tests/test_bingo.py::test_08_cn2_thua_chi_trung_1_so PASSED              [ 40%]
+tests/test_bingo.py::test_09_cn3_thang_xiu_bien_0_va_8 PASSED            [ 45%]
+tests/test_bingo.py::test_10_cn3_thang_hoa_bien_9_va_18 PASSED           [ 50%]
+tests/test_bingo.py::test_11_cn3_thang_tai_bien_19_va_27 PASSED          [ 55%]
+tests/test_bingo.py::test_12_cn3_thua_lon_nho_hoa PASSED                 [ 60%]
+tests/test_bingo.py::test_13_ngoai_le_cuoc_am_hoac_bang_0 PASSED         [ 65%]
+tests/test_bingo.py::test_14_ngoai_le_cuoc_vuot_so_du PASSED             [ 70%]
+tests/test_bingo.py::test_15_ngoai_le_so_chon_ngoai_0_den_9 PASSED       [ 75%]
+tests/test_bingo.py::test_16_ngoai_le_cua_chon_khong_hop_le PASSED       [ 80%]
+tests/test_bingo.py::test_17_nap_tien_hop_le PASSED                      [ 85%]
+tests/test_bingo.py::test_18_ngoai_le_nap_tien_khong_hop_le PASSED       [ 90%]
+tests/test_bingo.py::test_19_dinh_dang_tien_dau_phay PASSED              [ 95%]
+tests/test_bingo.py::test_20_luu_lich_su_va_tong_ket PASSED              [100%]
+
+============================= 20 passed in 0.06s ==============================
